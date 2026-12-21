@@ -1,0 +1,107 @@
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #14171f;
+  background: #f5f6f8;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+h1 {
+  margin: 0;
+}
+
+h2 {
+  font-size: 16px;
+  color: #5b6170;
+  font-weight: 500;
+}
+
+.location-picker {
+  display: flex;
+  gap: 4px;
+}
+
+.location-picker button {
+  border: 1px solid #d5d8de;
+  background: #fff;
+  border-radius: 999px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.location-picker button.active {
+  background: #14171f;
+  border-color: #14171f;
+  color: #fff;
+}
+
+.appointment-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.appointment-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #e3e5ea;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.appointment-card.cancelled {
+  opacity: 0.55;
+}
+
+.start-time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  min-width: 48px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.details span {
+  color: #5b6170;
+  font-size: 14px;
+}
+
+.badge {
+  font-size: 12px;
+  border-radius: 4px;
+  padding: 2px 8px;
+  background: #eceef2;
+}
+
+.empty,
+.error {
+  color: #5b6170;
+}
+
+.error {
+  color: #b42318;
+}
